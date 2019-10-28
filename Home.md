@@ -1,1 +1,1 @@
-![ApprenticeshipsSharedInfrastructure](https://github.com/SkillsFundingAgency/das-platform-automation/blob/shared_infrastructure/Shared-Infrastructure/images/ApprenticeshipsSharedInfrastructure.png)
+TBA
